@@ -6,7 +6,7 @@
 #let email = "js.castanedaburbano@gmail.com"
 #let github = "github.com/jusecabu"
 #let linkedin = "linkedin.com/in/jusecabu"
-#let phone = "+57 3173498824"
+#let phone = "+57 3174398824"
 
 #show: resume.with(
   author: name,
@@ -23,7 +23,12 @@
   lang: "es",
 )
 
-Estudiante de Ingeniería de Sistemas con énfasis en desarrollo de software, desarrollo full stack y gestión de proyectos.
+Practicante de Ingeniería de Sistemas | Desarrollo de Software
+
+Estudiante de Ingeniería de Sistemas con experiencia práctica en desarrollo full stack (React, Node.js, PostgreSQL) y
+desarrollo de aplicaciones de escritorio. Interesado en construir soluciones eficientes y con buena arquitectura, con capacidad
+de aprendizaje rápido de nuevas tecnologías. Actualmente en búsqueda de práctica profesional para aplicar y fortalecer mis
+conocimientos en un entorno de desarrollo real.
 
 == Educación
 
@@ -33,6 +38,7 @@ Estudiante de Ingeniería de Sistemas con énfasis en desarrollo de software, de
   dates: dates-helper(start-date: "Enero 2023", end-date: "Enero 2027"),
   degree: "Ingeniería de Sistemas",
 )
+- En curso, graduación prevista para Enero 2027.
 - Énfasis en desarrollo de software, desarrollo full stack y gestión de proyectos.
 - Participación en proyectos académicos relacionados con el desarrollo de aplicaciones web y móviles utilizando tecnologías como React, Node.js y PostgreSQL.
 - Desarrollo de habilidades en análisis de requisitos, diseño de software, pruebas y documentación técnica.
@@ -59,16 +65,36 @@ Estudiante de Ingeniería de Sistemas con énfasis en desarrollo de software, de
 - Revisión de código y evaluación de errores para mejorar la calidad del software desarrollado por los estudiantes.
 - Interpretación de conceptos técnicos del desarrollo web para facilitar el aprendizaje de los estudiantes y fomentar su interés en la programación.
 
-== Certificados
-#certificates(
-  name: "Desarrollo de Aplicaciones Web con React",
-  issuer: "Platzi",
-  date: "Marzo 2024",
+#work(
+  title: "Desarrollador Freelance",
+  location: "Cali, Colombia",
+  company: "Colegio ICIT",
+  dates: dates-helper(start-date: "Julio 2025", end-date: "Diciembre 2025"),
 )
+- Desarrollo freelance de una mejora integral al sistema de votaciones escolares existente del colegio, para su modelo propio de gobierno estudiantil.
+- Rediseño del backend con NestJS y PostgreSQL, optimizando la creación y gestión de periodos electorales frente a la versión anterior.
+- Implementación de un módulo mejorado para el manejo de estudiantes y candidatos, permitiendo una administración más flexible y menos propensa a errores.
+- Desarrollo de lógica para el manejo y conteo de votos segmentado por grado, garantizando trazabilidad y precisión en los resultados.
+- Rediseño de la interfaz con Astro, mejorando significativamente la experiencia de usuario (UI/UX) frente a la aplicación original.
+
+== Proyectos
+
+#project(
+  name: "App móvil de análisis y predicción de apuestas de fútbol",
+  role: "Desarrollador Full Stack",
+  dates: "",
+  url: "https://github.com/jusecabu/mobile-app-betsafe",
+)
+- Desarrollo de aplicación móvil con React Native y Expo para análisis de apuestas deportivas de fútbol.
+- Integración con Supabase como backend para gestión de datos y autenticación.
+- Implementación de un modelo predictivo para estimar el equipo ganador de un partido, basado en variables como historial de enfrentamientos, forma reciente y estadísticas de rendimiento.
+- Diseño de arquitectura cliente-servidor para el consumo eficiente del modelo desde la app móvil.
 
 == Aptitudes
-- *Lenguajes de programación:* JavaScript, TypeScript, HTML/CSS, PHP, Java
-- *Frameworks y tecnologías:* React, React Native, Next.js, Astro, Node.js, Nest.js, Express, MySQL, PostgreSQL, MongoDB, Git, Docker
+- *Lenguajes de programación:* JavaScript, TypeScript, HTML/CSS, PHP
+- *Frontend:* React, React Native, Next.js, Astro
+- *Backend:* Node.js, Deno, Nest.js, Express
+- *Herramientas y bases de datos:* MySQL, PostgreSQL, MongoDB, Git, Docker
 - *Habilidades blandas:* Trabajo en equipo, comunicación efectiva, resolución de problemas, adaptabilidad
 
 == Idiomas
