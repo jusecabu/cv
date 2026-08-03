@@ -35,7 +35,7 @@ conocimientos en un entorno de desarrollo real.
 #edu(
   institution: "Universidad Libre",
   location: "Cali, Colombia",
-  dates: dates-helper(start-date: "Enero 2023", end-date: "Enero 2027"),
+  dates: dates-helper(start-date: "Enero 2023", end-date: "Actualidad"),
   degree: "Ingeniería de Sistemas",
 )
 - En curso, graduación prevista para Enero 2027.
