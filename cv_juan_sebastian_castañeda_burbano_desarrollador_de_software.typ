@@ -91,11 +91,11 @@ conocimientos en un entorno de desarrollo real.
 - Diseño de arquitectura cliente-servidor para el consumo eficiente del modelo desde la app móvil.
 
 == Aptitudes
-- *Lenguajes de programación:* JavaScript, TypeScript, HTML/CSS, PHP
-- *Frontend:* React, React Native, Next.js, Astro
-- *Backend:* Node.js, Deno, Nest.js, Express
-- *Herramientas y bases de datos:* MySQL, PostgreSQL, MongoDB, Git, Docker
-- *Habilidades blandas:* Trabajo en equipo, comunicación efectiva, resolución de problemas, adaptabilidad
+- *Lenguajes de programación:* JavaScript, TypeScript, HTML/CSS, C\#, PHP, Python.
+- *Frontend:* React, React Native, Next.js, Astro.
+- *Backend:* Node.js, Deno, Nest.js, Express, ASP.NET Core.
+- *Herramientas y bases de datos:* MySQL, PostgreSQL, MongoDB, Prisma ORM, EF Core, Git, Docker.
+- *Habilidades blandas:* Trabajo en equipo, comunicación efectiva, resolución de problemas, adaptabilidad.
 
 == Idiomas
 - Español (Nativo)
